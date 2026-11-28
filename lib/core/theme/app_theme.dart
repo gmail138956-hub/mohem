@@ -24,7 +24,7 @@ class AppTheme {
           centerTitle: true,
           systemOverlayStyle: SystemUiOverlayStyle.light,
         ),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           color: AppColors.surfaceCard,
           elevation: 2,
           shape: RoundedRectangleBorder(
